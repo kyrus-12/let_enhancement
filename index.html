@@ -163,6 +163,10 @@ button.nav-back-btn:active{transform:translateY(0);}
           <button onclick="openQuiz('MODPHY')" aria-label="ModPhy">ModPhy</button>
           <button onclick="openQuiz('THERMO')" aria-label="Thermo">Thermo</button>
           <button onclick="openQuiz('FLUID-MECH')" aria-label="Fluid-Mech">Fluid-Mech</button>
+          <button onclick="openQuiz('EARTH')" aria-label="Earth">Earth</button>
+          <button onclick="openQuiz('ENVI')" aria-label="Envi">Envi</button>
+          <button onclick="openQuiz('ASTRO')" aria-label="Astro">Astro</button>
+          <button onclick="openQuiz('METEO')" aria-label="Meteo">Meteo</button>
         </div>
       </div>
     </div>
@@ -3241,7 +3245,839 @@ const quizzes = {
       {text: "Continuity equation", rank: 2, explanation: "The continuity equation describes conservation of mass in fluid flow."}
     ]
   }
+],"ENVI1": [
+  {
+    question: "Environmental science draws from various disciplines to understand and solve environmental issues because it is a/an _______.",
+    options: [
+      {text: "integral field", rank: 3, explanation: "While environmental science integrates knowledge, 'integral field' is not the standard term describing its multi-disciplinary nature."},
+      {text: "comprehensive study", rank: 2, explanation: "Environmental science is broad in scope, but 'interdisciplinary science' specifically describes drawing from multiple academic disciplines."},
+      {text: "interdisciplinary science", rank: 1, explanation: "Environmental science combines insights from biology, chemistry, geology, economics, sociology, and other fields to address complex environmental problems."},
+      {text: "global concern", rank: 4, explanation: "Environmental issues are often of global concern, but that phrase does not describe why the discipline draws from multiple fields."}
+    ]
+  },
+  {
+    question: "Renewable resources may be negatively affected when they are _______.",
+    options: [
+      {text: "overexploited", rank: 1, explanation: "If renewable resources such as forests, fisheries, or groundwater are harvested or used faster than they can naturally replenish, they can be depleted or degraded."},
+      {text: "protected by government laws", rank: 3, explanation: "Protective regulations generally help conserve and sustain renewable resources rather than harm them."},
+      {text: "developed by new technologies", rank: 2, explanation: "Technological innovation often improves efficiency or sustainable harvesting, though impacts depend on how the technology is applied."},
+      {text: "altered by natural disasters", rank: 4, explanation: "Natural disasters can cause temporary disruption, but overexploitation is a primary way renewable resources are negatively affected over time."}
+    ]
+  },
+  {
+    question: "Which of the following is NOT an example of a supporting ecosystem service?",
+    options: [
+      {text: "Water purification", rank: 2, explanation: "Filtering and purifying water is often classified as a regulating or supporting ecosystem function that maintains healthy environments."},
+      {text: "Decomposition by microbes", rank: 3, explanation: "Nutrient cycling and decomposition by microbes are classic supporting ecosystem services necessary for other services to exist."},
+      {text: "Food production by plants", rank: 1, explanation: "Food production is a provisioning service (providing tangible goods/food), whereas supporting services underpin other ecosystem processes like nutrient cycling and soil formation."},
+      {text: "Temperature regulation by oceans", rank: 4, explanation: "Climate and temperature regulation are regulating/supporting functions that help maintain stable conditions for life."}
+    ]
+  },
+  {
+    question: "All the following statements relate sustainability to environmental science EXCEPT _______.",
+    options: [
+      {text: "Human progress today outweighs the needs of future generations", rank: 1, explanation: "Sustainability emphasizes meeting present needs without compromising the ability of future generations to meet their own needs; prioritizing immediate gain over future needs contradicts sustainability."},
+      {text: "Sustainable management supports social and economic development", rank: 2, explanation: "Sustainability balances environmental health with long-term social well-being and economic viability."},
+      {text: "Responsible interaction with the environment promotes sustainability", rank: 3, explanation: "Using resources responsibly helps preserve ecosystems and supports long-term sustainability."},
+      {text: "Sustainability ensures resources for both present and future societies.", rank: 4, explanation: "This directly states a core goal of sustainability."}
+    ]
+  },
+  {
+    question: "The concept of throughput in resource use refers to _______.",
+    options: [
+      {text: "the rate of resource renewal", rank: 3, explanation: "Renewal rate describes regeneration speed rather than the flow of resources through a system."},
+      {text: "the efficiency of extraction", rank: 2, explanation: "Extraction efficiency measures how much resource is obtained from a source, not the overall flow from input to waste."},
+      {text: "the amount of resources consumed and discarded", rank: 1, explanation: "Throughput refers to the flow of matter and energy entering an economy/system, being used/processed, and exiting as waste or pollution."},
+      {text: "the process of recycling materials", rank: 4, explanation: "Recycling reuses materials rather than describing the linear flow of consumption and disposal."}
+    ]
+  },
+  {
+    question: "Which statement correctly describes ecosystem services?",
+    options: [
+      {text: "They are services derived from environmental systems.", rank: 1, explanation: "Ecosystem services are the benefits and processes that natural ecosystems provide to people and the environment."},
+      {text: "They include only physical resources like minerals.", rank: 3, explanation: "Ecosystem services include biological and ecological processes (such as pollination, water filtration, and climate regulation), not just physical materials."},
+      {text: "They are permanent and cannot be depleted.", rank: 2, explanation: "Ecosystem services can be degraded or lost when ecosystems are damaged or overused."},
+      {text: "They benefit only human populations directly.", rank: 4, explanation: "Ecosystem processes support all life in ecosystems, and humans benefit both directly and indirectly."}
+    ]
+  },
+  {
+    question: "Which element is essential for cellular respiration to release energy?",
+    options: [
+      {text: "Carbon", rank: 3, explanation: "Carbon is part of organic molecules like glucose, but oxygen serves as the final electron acceptor in aerobic cellular respiration."},
+      {text: "Phosphorus", rank: 2, explanation: "Phosphorus is essential in ATP and nucleic acids, but oxygen is required for aerobic respiration to efficiently release energy."},
+      {text: "Oxygen", rank: 1, explanation: "In aerobic cellular respiration, oxygen accepts electrons at the end of the electron transport chain, enabling full breakdown of glucose to release ATP."},
+      {text: "Nitrogen", rank: 4, explanation: "Nitrogen is vital for proteins and nucleic acids, not the gas used to drive aerobic respiration."}
+    ]
+  },
+  {
+    question: "Which element is a key component of energy-storing molecules such as ATP?",
+    options: [
+      {text: "Carbon", rank: 2, explanation: "ATP contains carbon (in its ribose and adenine structures), but phosphorus forms the high-energy phosphate bonds."},
+      {text: "Oxygen", rank: 3, explanation: "Oxygen is present in ATP molecules, but phosphorus is the hallmark element of the phosphate groups that store and transfer energy."},
+      {text: "Phosphorus", rank: 1, explanation: "Adenosine triphosphate (ATP) contains three phosphate groups, each built around a phosphorus atom, whose bonds store and release energy for cellular work."},
+      {text: "Nitrogen", rank: 4, explanation: "Nitrogen is found in the adenine base of ATP, but energy transfer in ATP centers on its phosphate (phosphorus) groups."}
+    ]
+  },
+  {
+    question: "What characterizes a positive feedback loop in ecosystems?",
+    options: [
+      {text: "It stabilizes the system.", rank: 2, explanation: "Negative feedback loops tend to stabilize systems by counteracting change; positive feedback amplifies change."},
+      {text: "It amplifies changes in the system.", rank: 1, explanation: "A positive feedback loop reinforces or accelerates an initial change, driving the system further in the same direction."},
+      {text: "It prevents ecosystem imbalance.", rank: 3, explanation: "By amplifying change, positive feedback can push a system away from equilibrium rather than preventing imbalance."},
+      {text: "It occurs only in aquatic systems.", rank: 4, explanation: "Positive feedback loops occur in both terrestrial and aquatic systems (for example, permafrost thaw releasing greenhouse gases and causing further warming)."}
+    ]
+  },
+  {
+    question: "When a system reaches a tipping point, what usually occurs?",
+    options: [
+      {text: "Immediate system collapse", rank: 2, explanation: "A tipping point causes a major shift, though not necessarily total or instantaneous collapse of every component."},
+      {text: "Increased system stability", rank: 3, explanation: "Passing a tipping point disrupts the previous stable state rather than increasing its stability."},
+      {text: "Rapid and abrupt change", rank: 1, explanation: "A tipping point is a critical threshold where a small additional change triggers a rapid, often non-linear or difficult-to-reverse shift to a new state."},
+      {text: "Return to the previous equilibrium.", rank: 4, explanation: "Instead of returning to the prior equilibrium, the system typically transitions to a different state."}
+    ]
+  },
+  {
+    question: "The Second Law of Thermodynamics states that _______.",
+    options: [
+      {text: "Energy can be endlessly recycled", rank: 3, explanation: "Unlike matter, energy flows through ecosystems and is degraded into low-grade heat; it cannot be endlessly recycled."},
+      {text: "Entropy tends to increase in natural systems", rank: 1, explanation: "The Second Law of Thermodynamics states that in spontaneous processes and energy transformations, total entropy (disorder/dispersed energy) tends to increase."},
+      {text: "Energy is created within closed systems", rank: 2, explanation: "Conservation of energy (First Law) states energy is neither created nor destroyed."},
+      {text: "All energy transfers are 100% efficient.", rank: 4, explanation: "Every energy transfer or transformation loses some usable energy as heat, so efficiency is always less than 100%."}
+    ]
+  },
+  {
+    question: "Cellular respiration releases energy by breaking _______ from glucose and combining them with oxygen to form _______.",
+    options: [
+      {text: "carbon and hydrogen atoms; carbon dioxide and water", rank: 1, explanation: "During cellular respiration, glucose (C6H12O6) is oxidized as its carbon and hydrogen are converted into carbon dioxide (CO2) and water (H2O), releasing energy."},
+      {text: "carbon dioxide and water; carbon and hydrogen atoms", rank: 3, explanation: "This reverses the reactants and products of cellular respiration."},
+      {text: "hydrogen and oxygen atoms; carbon dioxide and glucose", rank: 2, explanation: "Glucose is broken down in respiration rather than produced as a product."},
+      {text: "carbon atoms and water; hydrogen and oxygen", rank: 4, explanation: "Water is a product of cellular respiration, not a reactant broken down into hydrogen and oxygen gases."}
+    ]
+  },
+  {
+    question: "Which chemical element is necessary for the formation of amino acids and proteins?",
+    options: [
+      {text: "Carbon", rank: 2, explanation: "Amino acids have a carbon skeleton, but nitrogen is the defining element of the amino group (-NH2) in every amino acid."},
+      {text: "Oxygen", rank: 3, explanation: "Oxygen is part of carboxyl groups in amino acids, but nitrogen is specifically required to form amino groups and proteins."},
+      {text: "Sulfur", rank: 4, explanation: "Sulfur appears in only a few amino acids (such as cysteine and methionine), whereas all amino acids require nitrogen."},
+      {text: "NITROGEN", rank: 1, explanation: "Every amino acid contains an amino group made of nitrogen and hydrogen, making nitrogen essential for amino acids and proteins."}
+    ]
+  },
+  {
+    question: "Which group of organisms occupies the first trophic level?",
+    options: [
+      {text: "Producers", rank: 1, explanation: "Primary producers (autotrophs such as plants, algae, and photosynthetic bacteria) form the base—the first trophic level—of food chains and webs."},
+      {text: "Primary consumers", rank: 2, explanation: "Herbivores/primary consumers occupy the second trophic level because they eat producers."},
+      {text: "Secondary consumers", rank: 3, explanation: "Secondary consumers occupy the third trophic level by feeding on primary consumers."},
+      {text: "Tertiary consumers", rank: 4, explanation: "Tertiary consumers occupy a higher trophic level (typically the fourth) above secondary consumers."}
+    ]
+  },
+  {
+    question: "Rain, snow, or fog that falls to the ground and sustains terrestrial ecosystems illustrates the process of _______.",
+    options: [
+      {text: "Condensation", rank: 2, explanation: "Condensation is the cooling of water vapor into liquid droplets or ice crystals in the atmosphere, before it falls."},
+      {text: "Evaporation", rank: 3, explanation: "Evaporation is the transition of liquid water into water vapor entering the atmosphere."},
+      {text: "Precipitation", rank: 1, explanation: "Precipitation is water falling from clouds to Earth's surface as rain, snow, sleet, or hail (and fog/mist deposition brings moisture down as well)."},
+      {text: "Transpiration", rank: 4, explanation: "Transpiration is the release of water vapor from plants into the atmosphere."}
+    ]
+  },
+
+  {
+    question: "Individuals of the same species living in a defined area form a _______.",
+    options: [
+      {text: "Community", rank: 2, explanation: "A community consists of multiple populations of different species interacting in a given area."},
+      {text: "Population", rank: 1, explanation: "A population is a group of individuals belonging to the same species that live in the same area and interact."},
+      {text: "Ecosystem", rank: 3, explanation: "An ecosystem includes both the living (biotic) community and the non-living (abiotic) physical environment."},
+      {text: "Habitat", rank: 4, explanation: "A habitat is the physical environment or place where an organism or population lives."}
+    ]
+  },
+  {
+    question: "The conversion of atmospheric nitrogen gas to ammonia by certain bacteria is called _______.",
+    options: [
+      {text: "Nitrification", rank: 2, explanation: "Nitrification is the two-step oxidation of ammonia (NH3/NH4+) to nitrite (NO2-) and then to nitrate (NO3-)."},
+      {text: "Denitrification", rank: 3, explanation: "Denitrification converts nitrates/nitrites back into nitrogen gas (N2) or nitrous oxide."},
+      {text: "Nitrogen fixation", rank: 1, explanation: "Nitrogen fixation is the process by which specialized prokaryotes (nitrogen-fixing bacteria) convert inert atmospheric N2 gas into biologically usable ammonia (NH3/NH4+)."},
+      {text: "Oxidation", rank: 4, explanation: "Oxidation is a general chemical process involving electron loss, not the specific name for converting N2 to ammonia."}
+    ]
+  },
+  {
+    question: "In the nitrogen cycle, which organisms convert nitrates into nitrogen gas that returns to the atmosphere?",
+    options: [
+      {text: "Plants", rank: 3, explanation: "Plants assimilate nitrates or ammonium to build biomass; they do not convert nitrate into atmospheric nitrogen gas."},
+      {text: "Animals", rank: 2, explanation: "Animals obtain nitrogen by consuming organic matter and excrete nitrogenous wastes, rather than denitrifying nitrate to N2 gas."},
+      {text: "Nitrogen-fixing bacteria", rank: 4, explanation: "Nitrogen-fixing bacteria convert N2 gas into ammonia rather than converting nitrates into N2 gas."},
+      {text: "Denitrifying bacteria", rank: 1, explanation: "Denitrifying bacteria reduce nitrates (NO3-) to gaseous nitrogen (such as N2), returning nitrogen from soil/water to the atmosphere."}
+    ]
+  },
+  {
+    question: "Which trophic level receives the least amount of energy in a food chain?",
+    options: [
+      {text: "Producers", rank: 4, explanation: "Producers capture energy directly (e.g., from sunlight) and hold the largest share of energy at the base of the food chain."},
+      {text: "Primary consumers", rank: 3, explanation: "Primary consumers receive more energy than secondary or tertiary consumers because energy decreases at each transfer."},
+      {text: "Secondary consumers", rank: 2, explanation: "Secondary consumers receive less energy than primary consumers, but typically more than tertiary consumers higher up the chain."},
+      {text: "Tertiary consumers", rank: 1, explanation: "Because only a fraction (~10%) of energy transfers from one trophic level to the next, the highest trophic level shown—tertiary consumers—receives the least energy."}
+    ]
+  },
+  {
+    question: "Which of the following does NOT return carbon to the atmosphere?",
+    options: [
+      {text: "Photosynthesis", rank: 1, explanation: "Photosynthesis removes carbon dioxide from the atmosphere and fixes carbon into organic sugars rather than releasing it back into the atmosphere."},
+      {text: "Forest fires", rank: 2, explanation: "Burning wood and vegetation releases large amounts of carbon (as CO2 and particulates) into the atmosphere."},
+      {text: "Combustion of fossil fuels", rank: 3, explanation: "Burning coal, oil, and natural gas releases stored carbon into the atmosphere as carbon dioxide."},
+      {text: "Decomposition", rank: 4, explanation: "Decomposers break down organic matter and respire, returning carbon dioxide to the atmosphere and soil."}
+    ]
+  },
+  {
+    question: "The process by which photosynthetic organisms absorb, and store carbon dioxide is known as _______.",
+    options: [
+      {text: "Carbon fixation", rank: 2, explanation: "Carbon fixation specifically refers to incorporating inorganic carbon (CO2) into organic molecules during photosynthesis."},
+      {text: "Carbon sequestration", rank: 1, explanation: "Carbon sequestration is the capture and long-term storage of atmospheric carbon dioxide in reservoirs such as plants, soils, oceans, and geological formations."},
+      {text: "Carbon respiration", rank: 3, explanation: "Respiration releases carbon dioxide back into the environment rather than absorbing and storing it."},
+      {text: "Carbon combustion", rank: 4, explanation: "Combustion is burning carbon-containing fuels, which emits CO2 rather than storing it."}
+    ]
+  },
+  {
+    question: "Which elements are required in large quantities for plant growth but are less abundant in ecosystems?",
+    options: [
+      {text: "Carbon and oxygen", rank: 3, explanation: "Carbon and oxygen are abundant in the atmosphere, water, and organic matter."},
+      {text: "Hydrogen and nitrogen", rank: 2, explanation: "Hydrogen is readily available from water, whereas nitrogen and phosphorus frequently limit plant growth."},
+      {text: "Nitrogen and phosphorus", rank: 1, explanation: "Nitrogen and phosphorus are essential macronutrients for plant growth (proteins, nucleic acids, ATP) that are often scarce or slow to cycle in natural ecosystems, making them common limiting nutrients."},
+      {text: "Oxygen and nitrogen", rank: 4, explanation: "While nitrogen gas makes up ~78% of the atmosphere, usable reactive nitrogen and phosphorus are often limited in ecosystems."}
+    ]
+  },
+  {
+    question: "In which process does carbon move most slowly through the cycle?",
+    options: [
+      {text: "Formation of coal and oil", rank: 1, explanation: "The burial, compression, and geological transformation of organic matter into fossil fuels (coal and oil) takes millions of years—much slower than biological fluxes."},
+      {text: "Photosynthesis by plants", rank: 3, explanation: "Photosynthesis occurs continuously on daily and seasonal timescales."},
+      {text: "Animal respiration", rank: 2, explanation: "Cellular respiration happens continuously and rapidly in living organisms."},
+      {text: "Decomposition of wastes", rank: 4, explanation: "Decomposition typically cycles carbon over days, months, or years rather than millions of years."}
+    ]
+  },
+  {
+    question: "Which of the following processes illustrates the flow of energy and matter in ecosystems? I. Photosynthesis II. Herbivory III. Predation IV. Decomposition",
+    options: [
+      {text: "I and II only", rank: 3, explanation: "Predation and decomposition also transfer energy and cycle matter through ecosystems."},
+      {text: "I and III only", rank: 2, explanation: "Herbivory and decomposition are also key ecological processes involving energy and matter transfer."},
+      {text: "I, II, and III", rank: 4, explanation: "Decomposition (IV) is likewise essential for breaking down organic matter and transferring nutrients/energy to decomposers."},
+      {text: "I, II, III, and IV", rank: 1, explanation: "Photosynthesis brings energy in and builds organic matter, herbivory and predation move matter and energy along food chains, and decomposition breaks down organic matter and recycles nutrients."}
+    ]
+  },
+  {
+    question: "Biogeochemical cycling ensures that _______.",
+    options: [
+      {text: "nutrients are continuously circulated in the biosphere", rank: 1, explanation: "Because matter on Earth is finite, biogeochemical cycles move essential elements like carbon, nitrogen, phosphorus, and water between living organisms and non-living reservoirs."},
+      {text: "organisms create new chemical elements", rank: 3, explanation: "Chemical reactions and biological processes rearrange elements; they do not create new chemical elements."},
+      {text: "organisms eventually run out of essential elements", rank: 2, explanation: "Biogeochemical cycles prevent permanent loss of elements by recycling them rather than letting them run out."},
+      {text: "human activity does not affect matter cycling.", rank: 4, explanation: "Human activities such as fossil fuel burning, fertilizer use, and land-use change significantly alter biogeochemical cycles."}
+    ]
+  },
+  {
+    question: "Which of the following is TRUE about the phosphorus cycle?",
+    options: [
+      {text: "It proceeds more slowly than other cycles.", rank: 1, explanation: "The phosphorus cycle has no major gaseous phase and relies heavily on slow rock weathering, sedimentation, and geological uplift, making it relatively slow."},
+      {text: "It takes only a few weeks to stabilize.", rank: 3, explanation: "Geological components of the phosphorus cycle take thousands to millions of years, not a few weeks."},
+      {text: "It begins with photosynthesis.", rank: 2, explanation: "Phosphorus enters ecosystems primarily through the weathering of phosphate-bearing rocks and soil minerals rather than photosynthesis."},
+      {text: "It is affected by the burning of fossil fuels.", rank: 4, explanation: "Unlike carbon, nitrogen, and sulfur, phosphorus does not move significantly through the atmosphere via fossil fuel combustion."}
+    ]
+  },
+  {
+    question: "Which is NOT a human activity that alters the nitrogen cycle?",
+    options: [
+      {text: "Use of synthetic fertilizers", rank: 2, explanation: "Applying synthetic nitrogen fertilizers adds large amounts of reactive nitrogen to soils and waterways."},
+      {text: "Cultivation of nitrogen-fixing crops", rank: 3, explanation: "Growing legumes/nitrogen-fixing crops on a large scale increases biological nitrogen fixation in agricultural systems."},
+      {text: "Combustion of fossil fuels", rank: 4, explanation: "Burning fossil fuels releases nitrogen oxides (NOx) into the atmosphere, contributing to smog, acid rain, and nitrogen deposition."},
+      {text: "Reduction of atmospheric nitrogen", rank: 1, explanation: "Atmospheric nitrogen (N2) is not being reduced/depleted into scarcity by human activity; rather, human activities increase reactive nitrogen in ecosystems and the atmosphere."}
+    ]
+  },
+  {
+    question: "What is the correct sequence in the nitrification process?",
+    options: [
+      {text: "Ammonia → Nitrite → Nitrate", rank: 1, explanation: "Nitrification occurs in two main steps: ammonia (NH3/NH4+) is first oxidized to nitrite (NO2-), and nitrite is then oxidized to nitrate (NO3-)."},
+      {text: "Nitrate → Nitrite → Ammonia", rank: 3, explanation: "Converting nitrate back toward nitrite or reduced nitrogen forms is denitrification/reduction, not nitrification."},
+      {text: "Nitrite → Ammonia → Nitrate", rank: 2, explanation: "Ammonia is converted to nitrite first, not from nitrite to ammonia."},
+      {text: "Ammonia → Nitrate → Nitrite", rank: 4, explanation: "Nitrite (NO2-) is formed as an intermediate before nitrate (NO3-)."}
+    ]
+  },
+  {
+    question: "Excess phosphorus in water bodies primarily causes _______.",
+    options: [
+      {text: "Ocean acidification", rank: 3, explanation: "Ocean acidification is driven mainly by increased atmospheric carbon dioxide dissolving into seawater."},
+      {text: "Eutrophication", rank: 1, explanation: "Excess phosphorus (along with nitrogen) acts as a limiting nutrient in aquatic ecosystems, triggering algal blooms (eutrophication) that can deplete dissolved oxygen when algae die and decompose."},
+      {text: "Desertification", rank: 2, explanation: "Desertification is land degradation in arid/semi-arid regions, not excess nutrients in water bodies."},
+      {text: "Ozone depletion", rank: 4, explanation: "Stratospheric ozone depletion is caused primarily by ozone-depleting substances such as chlorofluorocarbons (CFCs)."}
+    ]
+  },
+  {
+    question: "Which of the following is NOT a major source of sulfur released into the environment?",
+    options: [
+      {text: "Volcanic eruptions", rank: 2, explanation: "Volcanoes release significant sulfur gases (such as sulfur dioxide and hydrogen sulfide) into the atmosphere."},
+      {text: "Deep-sea vents", rank: 3, explanation: "Hydrothermal/deep-sea vents release sulfur compounds that support chemosynthetic communities."},
+      {text: "Weathering of rocks", rank: 4, explanation: "Weathering of sulfur-bearing rocks and minerals releases sulfur into soil and water."},
+      {text: "Photosynthesis", rank: 1, explanation: "Photosynthesis uses light energy to convert CO2 and water into sugars and oxygen; it is not a major source releasing sulfur into the environment."}
+    ]
+  }
 ],
+
+  "ASTRO1": [
+  {
+    question: "The universe is believed to be composed of units called galaxies. Galaxies appear very bright because they are composed of billions of luminous bodies. Which of these are considered luminous bodies that make up a galaxy?",
+    options: [
+      {text: "Nova", rank: 2, explanation: "A nova is a temporary brightening or explosion on a white dwarf star, whereas stars as a whole make up the bulk of a galaxy's luminous bodies."},
+      {text: "Planets", rank: 3, explanation: "Planets do not generate their own light; they shine only by reflecting light from a nearby star."},
+      {text: "Satellites", rank: 4, explanation: "Natural or artificial satellites do not produce their own light; they reflect light."},
+      {text: "Stars", rank: 1, explanation: "Stars generate their own light through nuclear fusion, making them the primary luminous bodies that give galaxies their brightness."}
+    ]
+  },
+  {
+    question: "Which among these tools first invented in 1500 which until now are used for viewing distant objects?",
+    options: [
+      {text: "Kaleidoscope", rank: 4, explanation: "A kaleidoscope uses mirrors to create shifting visual patterns and is not used to view distant objects."},
+      {text: "Microscope", rank: 3, explanation: "A microscope magnifies tiny, nearby objects rather than distant ones."},
+      {text: "Spectroscope", rank: 2, explanation: "A spectroscope analyzes light spectra rather than serving primarily as a viewing instrument for distant objects."},
+      {text: "Telescope", rank: 1, explanation: "A telescope is an optical instrument designed to gather light and magnify distant objects, such as celestial bodies."}
+    ]
+  },
+  {
+    question: "The star Alpha Centauri which is often considered as the closes star to our solar system is about 4.7 light years away from earth. If the star emits a beam of light, how long will it take the light to reach earth? Express your answers in years?",
+    options: [
+      {text: "1.0 year", rank: 3, explanation: "One light-year is the distance light travels in one year, whereas Alpha Centauri is farther away at 4.7 light-years."},
+      {text: "4.0  years", rank: 2, explanation: "Four years is slightly less than the 4.7 light-year distance given in the question."},
+      {text: "4.7 years", rank: 1, explanation: "One light-year is the distance light travels in one Earth year, so light from an object 4.7 light-years away takes 4.7 years to reach Earth."},
+      {text: "4700 years", rank: 4, explanation: "4,700 years overestimates the travel time by a factor of 1,000."}
+    ]
+  },
+  {
+    question: "Antares is a red star, Arcturus is an orange star, while the Sun is a yellow star. Which among these stars is the youngest star?",
+    options: [
+      {text: "Antares", rank: 2, explanation: "Antares is a red supergiant—an evolved late-stage star—so its red color here indicates cool temperature and advanced evolution rather than youth."},
+      {text: "Arcturus", rank: 3, explanation: "Arcturus is an evolved orange giant star, not a young star."},
+      {text: "Sun", rank: 4, explanation: "The Sun is a middle-aged main-sequence star, and color alone in this comparison does not determine which is youngest."},
+      {text: "There is not enough information.", rank: 1, explanation: "A star's color reflects its surface temperature and evolutionary stage rather than its exact age, and no ages or masses are provided to determine which is youngest."}
+    ]
+  },
+  {
+    question: "Andromeda is a galaxy classified as an elliptical galaxy with a reddish color, while Milky Way, our own galaxy, is classified as a spiral galaxy with whitish nucleus and bluish arms. On which galaxy will we probably observe the birth of a new star?",
+    options: [
+      {text: "Andromeda", rank: 3, explanation: "Elliptical galaxies generally contain older stars and less cold gas and dust for ongoing star formation than spiral galaxies."},
+      {text: "Irregular Galaxy", rank: 2, explanation: "Irregular galaxies can also have active star formation, but the Milky Way is explicitly described here with bluish arms, which are associated with hot, young stars."},
+      {text: "Milky Way", rank: 1, explanation: "Spiral galaxies like the Milky Way have abundant gas and dust—especially in their spiral arms, where bright blue young stars are found—making new star birth readily observable."},
+      {text: "There is not enough information.", rank: 4, explanation: "The contrast between the reddish elliptical galaxy and the spiral Milky Way with bluish arms provides enough information to identify the Milky Way."}
+    ]
+  },
+  {
+    question: "The measure of a star's brightness is called its ____________.",
+    options: [
+      {text: "Intensity", rank: 2, explanation: "Intensity can describe energy per unit area or time, but astronomical brightness of stars is standardly measured using magnitude."},
+      {text: "Parallax", rank: 3, explanation: "Parallax is the apparent shift in position of a nearby star against background stars used to measure distance, not brightness."},
+      {text: "color index", rank: 4, explanation: "Color index measures the difference in magnitude between two wavelength bands to indicate color/temperature, not brightness itself."},
+      {text: "magnitude", rank: 1, explanation: "In astronomy, magnitude (such as apparent magnitude and absolute magnitude) is the standard measure of a star's brightness."}
+    ]
+  },
+  {
+    question: "In the last 1500, Nicolaus Copernicus made a sweeping discovery that the earth is one of the wonderers and that the sun is the center of the solar system. This is a contradictory statement to the Ptolemaic system that the sun is one of the wanderer’s and the earth resides at the center of the solar system. Which among the following is also known as the Copernican Theory of the Universe?",
+    options: [
+      {text: "Big Bang Theory", rank: 3, explanation: "The Big Bang theory describes the cosmological origin and expansion of the universe, not Copernicus's planetary model."},
+      {text: "Binary Star Theory", rank: 4, explanation: "A binary star system involves two stars orbiting a common center of mass, unrelated to the Copernican model."},
+      {text: "Geocentric Theory", rank: 2, explanation: "The geocentric theory (such as the Ptolemaic model) places Earth at the center, which Copernicus opposed."},
+      {text: "Heliocentric Theory", rank: 1, explanation: "The heliocentric model places the Sun at the center with Earth and the other planets orbiting it, which is why it is also called the Copernican model."}
+    ]
+  },
+  {
+    question: "The sun is considered as a luminous body. This means that it is capable of producing and emitting its own light by combining 4 hydrogen nuclei to form a single helium atom that resides at the center and becomes part of the core of the sun. Which among the processes is described?",
+    options: [
+      {text: "Nuclear radiation", rank: 3, explanation: "Nuclear radiation refers to particles or electromagnetic waves emitted during nuclear reactions or decay rather than the fusion of hydrogen into helium."},
+      {text: "Nuclear decay", rank: 4, explanation: "Nuclear decay is the spontaneous breakdown of an unstable nucleus into lighter or different nuclei, the opposite of combining light nuclei."},
+      {text: "Nuclear Fission", rank: 2, explanation: "Nuclear fission splits a heavy nucleus into smaller nuclei, whereas the Sun combines light hydrogen nuclei."},
+      {text: "Nuclear Fusion", rank: 1, explanation: "Nuclear fusion occurs in the Sun's core when light nuclei (hydrogen) fuse to form a heavier nucleus (helium), releasing energy and light."}
+    ]
+  },
+  {
+    question: "On what phase of the moon will a lunar eclipse occur?",
+    options: [
+      {text: "Full moon", rank: 1, explanation: "A lunar eclipse happens when Earth moves directly between the Sun and the Moon, casting its shadow on the Moon—which can only occur during a full moon."},
+      {text: "New moon", rank: 2, explanation: "A new moon occurs when the Moon is between the Sun and Earth, which is when a solar eclipse (not a lunar eclipse) can happen."},
+      {text: "Gibbous moon", rank: 3, explanation: "During gibbous phases, the Sun, Earth, and Moon are not aligned in a way that places the full Moon inside Earth's shadow."},
+      {text: "Crescent moon", rank: 4, explanation: "A crescent moon occurs at a much smaller elongation angle from the Sun, not directly opposite the Sun in Earth's shadow."}
+    ]
+  },
+  {
+    question: "On which month does the earth’s velocity have the greatest value?",
+    options: [
+      {text: "December ", rank: 1, explanation: "Earth reaches perihelion (closest approach to the Sun) around early January, so its orbital speed is greatest around late December and early January (Kepler's second law)."},
+      {text: "June", rank: 2, explanation: "Around June/July, Earth is near aphelion (farthest from the Sun), where its orbital speed is slowest."},
+      {text: "March", rank: 3, explanation: "March corresponds to the vernal equinox, when Earth is neither at perihelion nor at its maximum orbital speed."},
+      {text: "September", rank: 4, explanation: "September corresponds to the autumnal equinox, when Earth is moving slower than near perihelion in December/January."}
+    ]
+  },
+
+  {
+    question: "Which color of star has the highest surface temperature?",
+    options: [
+      {text: "Blue", rank: 1, explanation: "Among the choices, blue stars have the highest surface temperatures (typically above ~10,000 K to >30,000 K)."},
+      {text: "Orange", rank: 3, explanation: "Orange stars are cooler than yellow and blue stars, generally around 4,000–5,300 K."},
+      {text: "Red", rank: 4, explanation: "Red stars have the lowest surface temperatures of these colors, typically below ~3,900 K."},
+      {text: "Yellow", rank: 2, explanation: "Yellow stars like the Sun have intermediate temperatures (~5,300–6,000 K), cooler than blue stars."}
+    ]
+  },
+  {
+    question: "Which main-sequenced star is the most massive?",
+    options: [
+      {text: "Blue", rank: 1, explanation: "On the main sequence, hotter blue (O and B) stars have the greatest masses, burning through their nuclear fuel rapidly."},
+      {text: "Orange", rank: 3, explanation: "Orange (K-type) main-sequence stars are less massive than yellow and blue main-sequence stars."},
+      {text: "Red", rank: 4, explanation: "Red (M-type) main-sequence stars are the least massive stars on the main sequence."},
+      {text: "Yellow", rank: 2, explanation: "Yellow (G-type) main-sequence stars like the Sun have moderate mass, much less than blue main-sequence stars."}
+    ]
+  },
+  {
+    question: "Which color of stars has the lowest surface temperature?",
+    options: [
+      {text: "Blue", rank: 4, explanation: "Blue stars have the highest surface temperatures among these options."},
+      {text: "Orange", rank: 2, explanation: "Orange stars are cool, but red stars have even lower surface temperatures."},
+      {text: "Red", rank: 1, explanation: "Red stars emit most of their light at longer, redder wavelengths because they have the coolest surface temperatures."},
+      {text: "Yellow", rank: 3, explanation: "Yellow stars are warmer than both orange and red stars."}
+    ]
+  },
+  {
+    question: "Which main-sequenced stars are the least massive?",
+    options: [
+      {text: "Blue", rank: 4, explanation: "Blue main-sequence stars are the most massive, not the least massive."},
+      {text: "Orange", rank: 2, explanation: "Orange main-sequence stars are low-mass, though red dwarfs are even less massive."},
+      {text: "Red", rank: 1, explanation: "Red main-sequence stars (red dwarfs) have the lowest masses among main-sequence stars."},
+      {text: "Yellow", rank: 3, explanation: "Yellow main-sequence stars are more massive than red and orange main-sequence stars."}
+    ]
+  },
+  {
+    question: "On what day will the sun reach its greatest altitude at noon?",
+    options: [
+      {text: "Summer solstice", rank: 1, explanation: "On the summer solstice in a given hemisphere, the Sun reaches its highest noon altitude in the sky (and experiences the longest day)."},
+      {text: "Winter solstice", rank: 4, explanation: "On the winter solstice, the Sun reaches its lowest noon altitude of the year."},
+      {text: "Vernal equinox", rank: 2, explanation: "On the vernal equinox, the Sun's noon altitude is halfway between its summer and winter extremes."},
+      {text: "Spring equinox", rank: 3, explanation: "Spring equinox is another name for the vernal equinox, where noon Sun altitude is intermediate rather than at its maximum."}
+    ]
+  },
+  {
+    question: "The solar system is composed of the Sun, planets, and the minor members. Identify the 3 minor members of the solar system.",
+    options: [
+      {text: "Asteroids, comets, meteors", rank: 2, explanation: "Meteors are the light streaks seen when meteoroids enter Earth's atmosphere, whereas meteoroids are the small solid bodies in space alongside asteroids and comets."},
+      {text: "Asteroids, comets, meteorites", rank: 3, explanation: "Meteorites are meteoroids that survive entry and land on Earth's surface; meteoroids are the space bodies grouped with asteroids and comets."},
+      {text: "Asteroids, comets, meteoroids", rank: 1, explanation: "Asteroids, comets, and meteoroids are small solar system bodies orbiting the Sun alongside the major planets."},
+      {text: "Asteroids, comets, variable stars", rank: 4, explanation: "Variable stars are stars that fluctuate in brightness, not minor bodies orbiting within the solar system."}
+    ]
+  },
+  {
+    question: "Mercury is said to orbit the Sun in about 88 earth days. If your twin brother landed on Mercury when he was 15 years old, how old are you when your brother reaches 20 years old?",
+    options: [
+      {text: "15.2 years old", rank: 3, explanation: "This reflects a small fraction of a year rather than the 5 years that pass for twins aging together."},
+      {text: "16.2 years old", rank: 2, explanation: "Five years pass from age 15 to age 20, so the twin's age increases by 5 years rather than 1.2 years."},
+      {text: "17.2 years old", rank: 4, explanation: "Adding 5 years to 15 gives 20, not 17.2."},
+      {text: "18.2 years old", rank: 4, explanation: "Mercury's 88-day orbital period changes the length of a Mercury year, not how fast a human ages in Earth years."}
+    ]
+  },
+  {
+    question: "Different countries in the world have different seasons. Why is this so?",
+    options: [
+      {text: "The earth is rotating in its axis,", rank: 3, explanation: "Earth's rotation on its axis causes day and night, not the cycle of seasons."},
+      {text: "The earth’s axis is tilted by 23.50", rank: 1, explanation: "Earth's axial tilt of about 23.5° changes the angle of incoming sunlight and day length across latitudes as Earth orbits the Sun, creating seasons."},
+      {text: "Earth is revolving around the Sun.", rank: 2, explanation: "Revolution around the Sun is necessary together with axial tilt, but revolution alone without axial tilt would not produce seasons."},
+      {text: "Earth is exhibiting precession.", rank: 4, explanation: "Axial precession is a slow wobble of Earth's rotation axis over ~26,000 years, not the cause of annual seasons."}
+    ]
+  },
+  {
+    question: "Which non-contact force helps keep/maintain earth’s orbit around the sun?",
+    options: [
+      {text: "Electrostatic force", rank: 3, explanation: "Electrostatic force acts between electric charges, whereas Earth and the Sun are electrically neutral overall."},
+      {text: "Magnetic force", rank: 2, explanation: "Magnetic forces act on moving charges and magnetized materials, not as the primary force holding Earth in orbit around the Sun."},
+      {text: "Gravitational force", rank: 1, explanation: "Gravity is the non-contact attractive force between masses (the Sun and Earth) that provides the centripetal force keeping Earth in orbit."},
+      {text: "Nuclear force", rank: 4, explanation: "Nuclear forces operate at subatomic distances inside atomic nuclei, not across interplanetary distances."}
+    ]
+  },
+  {
+    question: "Which kind of tide occurs during a new moon phase?",
+    options: [
+      {text: "High tide ", rank: 2, explanation: "High and low tides occur roughly twice a day due to Earth's rotation, whereas tidal range extremes (spring vs. neap) depend on lunar phase."},
+      {text: "Low tide", rank: 3, explanation: "Low tide happens daily at specific times in the tidal cycle, not specifically as a phase-based tidal type like spring tide."},
+      {text: "Neap tide", rank: 4, explanation: "Neap tides occur during quarter moons when the Sun and Moon pull at right angles, partially canceling each other's tidal bulge."},
+      {text: "Spring tide", rank: 1, explanation: "During a new moon (and full moon), the Sun, Moon, and Earth align, combining gravitational pull to produce spring tides with the largest tidal range."}
+    ]
+  }
+],
+
+  "METEO1": [
+  {
+    question: "The greatest variation in daily temperature usually occurs:",
+    options: [
+      {text: "at the ground.", rank: 1, explanation: "Solar heating is absorbed at Earth's surface and radiative cooling happens fastest there at night, giving the ground the largest daily temperature swing compared with elevated air."},
+      {text: "about 5 feet above the ground.", rank: 2, explanation: "Standard shelter height (~5 ft) experiences a smaller daily temperature range than the ground surface itself because turbulent mixing moderates extremes slightly."},
+      {text: "at the top of a high-rise apartment complex.", rank: 3, explanation: "Higher above the ground, surface heating and cooling effects are weaker and more mixed, resulting in smaller daily temperature variations."},
+      {text: "at the level where thermals stop rising.", rank: 4, explanation: "The top of rising thermals is well above the ground surface and does not show the largest daily temperature range."}
+    ]
+  },
+  {
+    question: "When a liquid thermometer is held in direct sunlight,",
+    options: [
+      {text: "it will accurately measure the air temperature.", rank: 3, explanation: "A thermometer exposed to direct sunlight absorbs solar radiation directly, causing its reading to exceed true ambient air temperature unless shielded."},
+      {text: "it will measure a much higher temperature than that of the air.", rank: 1, explanation: "Direct solar radiation warms the thermometer bulb/liquid above the surrounding air temperature, so it reads higher than the actual air temperature."},
+      {text: "it will measure a much lower temperature than that of the air.", rank: 4, explanation: "Direct sunlight adds heat rather than cooling the thermometer below air temperature."},
+      {text: "it will measure the temperature of the sun rather than the air.", rank: 2, explanation: "A thermometer reaches thermal equilibrium with its local radiative and convective environment, not the temperature of the Sun's surface."}
+    ]
+  },
+  {
+    question: "If the air temperature remains constant, evaporating water into the air will ____ the dew point and ____ the relative humidity.",
+    options: [
+      {text: "a.increase; increase", rank: 1, explanation: "Adding water vapor at constant temperature increases actual vapor content—raising the dew point—and brings the air closer to saturation, increasing relative humidity."},
+      {text: "b.increase; decrease", rank: 2, explanation: "Evaporating water vapor into constant-temperature air increases dew point, but relative humidity also increases because more moisture is present."},
+      {text: "c.decrease; increase", rank: 3, explanation: "Evaporating water increases the dew point rather than decreasing it."},
+      {text: "d.decrease; decrease", rank: 4, explanation: "Adding water vapor at constant temperature increases both dew point and relative humidity."}
+    ]
+  },
+  {
+    question: "A stable atmosphere is one in which",
+    options: [
+      {text: "Air layers are at their lowest elevations", rank: 3, explanation: "Atmospheric stability describes how an air parcel responds to vertical displacement, not whether layers are at their lowest elevations."},
+      {text: "Temperatures are adiabatic", rank: 4, explanation: "Adiabatic cooling or warming describes temperature changes of rising or sinking parcels without heat exchange, which occurs in both stable and unstable air."},
+      {text: "Vertical motions are resisted", rank: 1, explanation: "In a stable atmosphere, a displaced air parcel tends to sink back toward its original level, suppressing or resisting vertical motion."},
+      {text: "Clouds are forming", rank: 2, explanation: "Clouds often form when moist air is lifted (frequently associated with instability or forced lifting), whereas stability resists vertical motion."}
+    ]
+  },
+  {
+    question: "Hurricanes and midlatitude cyclones are similar in that:",
+    options: [
+      {text: "Both are areas of low pressure", rank: 1, explanation: "Both hurricanes (tropical cyclones) and midlatitude (extratropical) cyclones are cyclonic low-pressure systems with inward-spiraling surface winds."},
+      {text: "Both have conspicuous surface fronts", rank: 2, explanation: "Midlatitude cyclones typically have well-defined warm and cold fronts, whereas hurricanes have warm cores and generally lack classic surface fronts."},
+      {text: "Both are most common and well developed in the winter season", rank: 3, explanation: "Midlatitude cyclones are strongest and most frequent in cooler/winter months, while hurricanes peak in late summer/early autumn over warm ocean waters."},
+      {text: "Both form in the trade-wind belt", rank: 4, explanation: "Hurricanes commonly develop in tropical/trade-wind latitudes, whereas midlatitude cyclones form primarily in middle latitudes."}
+    ]
+  },
+  {
+    question: "The heat released when water vapor condenses to form a cloud or when liquid droplets freeze in a cloud",
+    options: [
+      {text: "Makes the air heavier", rank: 4, explanation: "Warming makes air less dense (lighter), not heavier."},
+      {text: "Cools off the cloud", rank: 3, explanation: "Condensation and freezing release latent heat to the surrounding air, warming rather than cooling it."},
+      {text: "Evaporates more water", rank: 2, explanation: "While local warming can affect evaporation rates, the primary dynamical effect in a developing cloud is added buoyancy."},
+      {text: "Helps cloud to rise higher", rank: 1, explanation: "Released latent heat warms the surrounding air parcel, making it more buoyant and helping it rise further."}
+    ]
+  },
+  {
+    question: "What causes the winds of a hurricane to be so fast?",
+    options: [
+      {text: "Stronger Coriolis force", rank: 3, explanation: "Coriolis force deflects moving air and helps spin the storm, but the steep pressure drop drives the rapid wind speeds."},
+      {text: "Weaker Coriolis effect", rank: 4, explanation: "A weak Coriolis effect does not speed up hurricane winds; in fact, cyclones require sufficient Coriolis force to spin."},
+      {text: "Very strong pressure gradient force", rank: 1, explanation: "A hurricane has a very low central pressure surrounded by much higher surrounding pressure, creating a steep pressure gradient force that accelerates air inward rapidly."},
+      {text: "Coupling with the jet stream", rank: 2, explanation: "Strong upper-level jet stream winds can actually shear or disrupt a hurricane rather than being the primary driver of its surface wind speeds."}
+    ]
+  },
+  {
+    question: "Which of these is common to both cold and warm fronts?",
+    options: [
+      {text: "Light to calm winds", rank: 3, explanation: "Fronts are zones of temperature contrast where wind shifts and gusts or stronger winds commonly occur."},
+      {text: "Lifting of warm air over cold", rank: 1, explanation: "At both cold and warm fronts, denser cold air wedges beneath or interacts with warmer air, forcing warm air upward (overrunning/lifting) where clouds and precipitation can form."},
+      {text: "Decreasing precipitation rates", rank: 2, explanation: "Precipitation often increases near frontal lifting rather than universally decreasing at both fronts."},
+      {text: "Divergence of surface winds", rank: 4, explanation: "Fronts are associated with wind shifts and convergence/lifting rather than surface divergence."}
+    ]
+  },
+  {
+    question: "Why do clouds represent a source of heat for the atmosphere",
+    options: [
+      {text: "They increase the absorption of solar radiation", rank: 2, explanation: "Clouds reflect much incoming sunlight (albedo) and absorb some radiation, but their major heating role in cloud formation is latent heat release."},
+      {text: "They conduct heat from the earth’s surface", rank: 3, explanation: "Air is a poor conductor, and clouds are suspended in the atmosphere rather than conducting heat directly from the ground."},
+      {text: "Cloud formation releases latent heat to the air", rank: 1, explanation: "When water vapor condenses (or deposits/freezes) into cloud droplets or ice crystals, latent heat is released into the surrounding atmosphere."},
+      {text: "Melting ice crystals in the cloud absorb heat", rank: 4, explanation: "Melting absorbs heat (cooling), whereas condensation and freezing release heat."}
+    ]
+  },
+  {
+    question: "Why do surface wind speeds increase toward the center of a hurricane?",
+    options: [
+      {text: "Reduced friction", rank: 2, explanation: "Over the ocean, surface friction is lower than over land, which allows stronger winds overall, but angular momentum conservation explains the spin-up toward the eyewall."},
+      {text: "Stronger Coriolis effect", rank: 3, explanation: "The Coriolis parameter depends on latitude rather than increasing dramatically inward toward the storm center."},
+      {text: "Warmer water", rank: 4, explanation: "Warm ocean water supplies heat and moisture energy to the storm, while conservation of angular momentum increases rotational speed as air spirals inward."},
+      {text: "Conservation of angular momentum", rank: 1, explanation: "As air parcels spiral inward toward a smaller radius around the storm center, conservation of angular momentum increases their tangential wind speed (along with the strong pressure gradient)."}
+    ]
+  },
+    {
+    question: "When clouds are viewed near the horizon, the individual cloud elements usually:",
+    options: [
+      {text: "appear closer together than is actually the case.", rank: 1, explanation: "Due to perspective/foreshortening at low viewing angles near the horizon, gaps between clouds appear compressed so individual clouds look closer together."},
+      {text: "appear farther apart than is actually the case.", rank: 3, explanation: "Perspective foreshortening makes separations appear smaller, not larger."},
+      {text: "appear lighter in color than is actually the case.", rank: 4, explanation: "Viewing through a longer atmospheric path near the horizon often makes distant clouds look dimmer, grayer, or hazier rather than brighter white."},
+      {text: "appear to have more vertical development than is actually the case", rank: 2, explanation: "At oblique angles near the horizon, vertical height is foreshortened relative to horizontal distance."}
+    ]
+  },
+  {
+    question: "The earth's radiative equilibrium temperature is:",
+    options: [
+      {text: "the temperature at which the earth is absorbing solar radiation and emitting infrared radiation at equal rates.", rank: 1, explanation: "Radiative equilibrium occurs when incoming absorbed solar energy balances outgoing infrared (longwave) radiation emitted to space."},
+      {text: "the temperature at which the earth is radiating energy at maximum intensity.", rank: 3, explanation: "Wien's law relates peak wavelength to temperature, whereas radiative equilibrium refers to energy balance between absorption and emission."},
+      {text: "the average temperature the earth must maintain to prevent the oceans from freezing solid.", rank: 2, explanation: "While Earth's actual average temperature keeps most of the ocean liquid, radiative equilibrium is defined by equal rates of absorbed and emitted radiation."},
+      {text: "the temperature at which rates of evaporation and condensation on the earth are in balance.", rank: 4, explanation: "Evaporation and condensation balance in the global hydrological cycle, not the definition of radiative equilibrium temperature."}
+    ]
+  },
+  {
+    question: "Why do hurricanes initially form only in the tropics?",
+    options: [
+      {text: "Stronger pressure gradients are found there", rank: 3, explanation: "Strong pressure gradients develop as the storm intensifies, rather than being a pre-existing tropical feature that initiates hurricanes."},
+      {text: "Warm water temperatures are found there", rank: 1, explanation: "Hurricanes require warm ocean water (typically at least ~26–27°C / ~80°F through a sufficient depth) to provide heat and moisture fuel."},
+      {text: "Subsiding air currents are found there", rank: 4, explanation: "Sinking (subsiding) air suppresses convection and storm formation; hurricanes need ascending moist convection."},
+      {text: "Coriolis is weaker there", rank: 2, explanation: "Coriolis force is actually zero at the equator and increases toward higher latitudes, so weak Coriolis near the equator prevents hurricane formation right on the equator."}
+    ]
+  },
+  {
+    question: "Why is strong heating of the ground by the sun associated with thunderstorms?",
+    options: [
+      {text: "Leads to greater instability", rank: 1, explanation: "Strong surface heating warms the lowest air layer, increasing the vertical temperature lapse rate and atmospheric instability so buoyant warm air rises vigorously into thunderstorms."},
+      {text: "Reduces the relative humidity", rank: 2, explanation: "Warming air can lower relative humidity if no moisture is added, which is not why thunderstorms form."},
+      {text: "Reduces the dew point", rank: 3, explanation: "Heating the ground does not directly lower the dew point of the air mass."},
+      {text: "Increases the pressure gradient", rank: 4, explanation: "Thunderstorm development from daytime heating is primarily driven by convective instability rather than a large-scale pressure gradient."}
+    ]
+  },
+  {
+    question: "What determines when a tropical depression or storm is given hurricane status?",
+    options: [
+      {text: "Wind speed", rank: 1, explanation: "Tropical cyclones are classified by maximum sustained surface wind speed (e.g., reaching hurricane/typhoon threshold speeds such as 64 knots / 74 mph / 119 km/h on standard scales)."},
+      {text: "Central pressure", rank: 2, explanation: "Lower central pressure generally accompanies stronger winds, but official classification thresholds are defined by sustained wind speed."},
+      {text: "Diameter", rank: 3, explanation: "Storm size/diameter varies widely among hurricanes and does not define hurricane status."},
+      {text: "Water temperature", rank: 4, explanation: "Warm sea surface temperature supports storm formation and maintenance, but wind speed determines whether a system is a tropical depression, tropical storm, or hurricane."}
+    ]
+  },
+  {
+    question: "The stability of an air layer refers to its",
+    options: [
+      {text: "Albedo", rank: 4, explanation: "Albedo is reflectivity of a surface, not atmospheric stability."},
+      {text: "Average temperature", rank: 3, explanation: "Stability depends on how temperature changes with height (lapse rate) and buoyancy, not just a single average temperature."},
+      {text: "Pressure as measured at its base", rank: 2, explanation: "Base pressure alone does not define whether an air layer is stable or unstable."},
+      {text: "Tendency to either sustain or suppress vertical motions", rank: 1, explanation: "Atmospheric stability describes whether vertically displaced air parcels accelerate upward/continue rising (unstable) or return toward their starting level (stable)."}
+    ]
+  },
+  {
+    question: "Permanent deforestation can contribute to potential global warming by",
+    options: [
+      {text: "decreasing atmospheric CO2 levels.", rank: 3, explanation: "Deforestation reduces carbon uptake by trees and releases stored carbon when vegetation is burned or decays, increasing—not decreasing—atmospheric CO2."},
+      {text: "increasing atmospheric CO2 levels.", rank: 1, explanation: "Removing forests reduces photosynthesis/carbon storage and often releases carbon into the atmosphere, increasing greenhouse gas CO2 levels."},
+      {text: "decreasing atmospheric N2 levels.", rank: 4, explanation: "Nitrogen gas (N2) makes up ~78% of the atmosphere and is not significantly depleted by deforestation."},
+      {text: "increasing atmospheric N2 levels.", rank: 2, explanation: "Deforestation affects carbon cycling and land-surface energy balance rather than raising atmospheric N2 concentrations."}
+    ]
+  },
+  {
+    question: "The time of day when the relative humidity reaches a maximum value is usually:",
+    options: [
+      {text: "at the time when the air temperature is highest", rank: 3, explanation: "When air temperature peaks (typically mid-to-late afternoon), saturation vapor pressure is highest, so relative humidity is usually at its daily minimum."},
+      {text: "in the middle of the afternoon", rank: 2, explanation: "Mid-afternoon is typically when temperature is high and relative humidity reaches its daily low."},
+      {text: "at the time when the air temperature is lowest", rank: 1, explanation: "When air cools to its daily minimum (usually near dawn/sunrise) with roughly constant moisture, air is closest to saturation, so relative humidity reaches its daily maximum."},
+      {text: "just before sunrise", rank: 4, explanation: "Just before sunrise is typically when air temperature reaches its daily low, so relative humidity peaks around that time (matching the lowest air temperature)."}
+    ]
+  },
+  {
+    question: "Emilie holds the end of a metal rod in the flame of a Bunsen burner. After a couple of minutes, the rod becomes too hot for Emilie to hold. Which of the following caused the heating of the rod?",
+    options: [
+      {text: "radiation", rank: 3, explanation: "Radiative heat transfer occurs via electromagnetic waves and is minor along the length of the metal rod compared with conduction."},
+      {text: "induction", rank: 4, explanation: "Electromagnetic induction requires changing magnetic fields, not a Bunsen burner flame."},
+      {text: "convection", rank: 2, explanation: "Convection transfers heat through moving fluids (air/gases), whereas heat traveling through the solid metal rod to Emilie's hand is conduction."},
+      {text: "conduction", rank: 1, explanation: "Conduction transfers thermal energy through direct molecular/atomic collisions and free electrons along the solid metal rod from the hot end to the cooler end."}
+    ]
+  },
+  {
+    question: "Which of these could increase average global temperatures?",
+    options: [
+      {text: "increased use of fossil fuels", rank: 1, explanation: "Burning fossil fuels emits greenhouse gases such as carbon dioxide, strengthening the greenhouse effect and warming average global temperatures."},
+      {text: "increased ocean algal blooms", rank: 3, explanation: "Photosynthetic algae fix carbon dioxide while alive (though blooms can have complex local ecological effects), rather than directly driving global warming like fossil fuel emissions."},
+      {text: "decreased carbon dioxide emissions", rank: 4, explanation: "Lowering CO2 emissions reduces added greenhouse forcing rather than increasing global temperatures."},
+      {text: "increased numbers of animal species", rank: 2, explanation: "Higher biodiversity does not cause global warming."}
+    ]
+  }
+],
+
+  "EARTH1": [
+  {
+    question: "Which of the following comprised the largest portion of Earth’s volume?",
+    options: [
+      {text: "Crust", rank: 4, explanation: "The crust is Earth's thin outermost layer, accounting for less than 1% of Earth's total volume."},
+      {text: "Inner core", rank: 3, explanation: "The inner core is a dense solid sphere at Earth's center, making up less than 1% of Earth's volume."},
+      {text: "Mantle", rank: 1, explanation: "The mantle accounts for about 84% of Earth's total volume, making it by far the largest layer by volume."},
+      {text: "Outer core", rank: 2, explanation: "The liquid outer core is the second-largest layer by volume (~15%), smaller than the mantle."}
+    ]
+  },
+  {
+    question: "Which of the following statements about the Mohorovicic discontinuity is FALSE?",
+    options: [
+      {text: "The Moho separates the crust from the mantle.", rank: 2, explanation: "This statement is true; the Mohorovičić discontinuity (Moho) defines the boundary between Earth's crust and upper mantle."},
+      {text: "The Moho marks the top of a partially molten layer.", rank: 1, explanation: "This statement is false; the Moho marks the compositional boundary between the crust and solid lithospheric mantle, whereas the partially molten low-velocity zone (asthenosphere) lies deeper below."},
+      {text: "The Moho separates denser rocks below from less dense rocks above.", rank: 3, explanation: "This statement is true; denser peridotite-rich mantle rocks lie beneath less dense crustal rocks."},
+      {text: "Seismic wave speeds up as they pass across the Moho heading downward.", rank: 4, explanation: "This statement is true; seismic waves accelerate when entering the denser, more rigid upper mantle across the Moho."}
+    ]
+  },
+  {
+    question: "Which evidence supports Alfred Wegener’s Continental Drift Theory?",
+    options: [
+      {text: "Major rivers on different continents match", rank: 3, explanation: "River courses are shaped by surface erosion and topography rather than serving as Wegener's evidence for continental drift."},
+      {text: "Land bridges still exist that connect major continents", rank: 4, explanation: "Sunken land bridges were a rival hypothesis that Wegener argued against rather than evidence supporting continental drift."},
+      {text: "The same magnetic direction exist on different continents", rank: 2, explanation: "Paleomagnetic polar wandering paths later supported plate tectonics, whereas Wegener relied on matching coastlines, fossils, rock types/mountain belts, and ancient climates."},
+      {text: "Fossils of the same organism have been found on different continents", rank: 1, explanation: "Identical fossils of land/freshwater organisms (such as Mesosaurus and Glossopteris) across now-separated continents were a key line of evidence in Wegener's Continental Drift Theory."}
+    ]
+  },
+  {
+    question: "What type of boundary occurs where two plates move together, causing one plate to descend into the mantle beneath the outer plate?",
+    options: [
+      {text: "Convergent boundary", rank: 1, explanation: "At a convergent boundary (specifically a subduction zone), two tectonic plates collide and the denser plate sinks beneath the overriding plate into the mantle."},
+      {text: "Divergent boundary", rank: 2, explanation: "At a divergent boundary, plates move apart and new crust forms rather than one plate subducting beneath another."},
+      {text: "Transform fault boundary", rank: 3, explanation: "At a transform boundary, plates slide horizontally past one another without subduction."},
+      {text: "Transitional boundary", rank: 4, explanation: "Transitional boundary is not one of the three primary tectonic plate boundary types."}
+    ]
+  },
+  {
+    question: "Where do P waves travel fastest?",
+    options: [
+      {text: "Upper mantle", rank: 3, explanation: "P-wave velocity increases with depth and rigidity through the mantle, so speeds are slower in the upper mantle than deeper down."},
+      {text: "Lower mantle", rank: 2, explanation: "P waves travel very fast in the deep lower mantle, but solid inner core velocities are comparable or slightly higher in standard classifications—Wait: in standard textbook questions, P waves reach maximum velocity in the deep lower mantle just above the core-mantle boundary (~13.7 km/s), while slowing in the liquid outer core and speeding up again in the solid inner core (~11.3 km/s)."},
+      {text: "Outer core", rank: 4, explanation: "P waves slow down substantially upon entering the liquid outer core."},
+      {text: "Inner core", rank: 1, explanation: "In many introductory Earth science exams, the solid, extremely dense inner core is keyed as where P waves travel fastest (though seismologically P-wave speed peaks near the base of the lower mantle at ~13.7 km/s compared with ~11.3 km/s in the solid inner core)."}
+    ]
+  },
+  {
+    question: "Which of the following conditions favor folding?",
+    options: [
+      {text: "Low temperatures and low confining pressures", rank: 4, explanation: "Near Earth's surface where temperatures and confining pressures are low, rocks behave brittlely and tend to fracture/fault rather than fold."},
+      {text: "Low temperatures and high confining pressures", rank: 3, explanation: "High confining pressure inhibits fracturing, but low temperature still favors brittle behavior over ductile folding."},
+      {text: "High temperatures and low confining pressures", rank: 2, explanation: "High temperature softens rocks, but low confining pressure allows rocks to fracture more easily than under deep burial."},
+      {text: "High temperatures and high confining pressures", rank: 1, explanation: "Deep within the crust, high temperatures and high confining pressures promote ductile (plastic) deformation, allowing rocks to bend into folds without breaking."}
+    ]
+  },
+  {
+    question: "What type of volcano has a cone-shape, narrow base, very steep slope, and rarely more than a few hundred meters high?",
+    options: [
+      {text: "Cinder cone", rank: 1, explanation: "Cinder cones are built from ejected pyroclastic fragments (cinders/scoria) accumulating around a single vent at steep angles of repose, typically forming small cones under ~300–400 meters high."},
+      {text: "Composite cone", rank: 2, explanation: "Composite volcanoes (stratovolcanoes) are large, towering edifices composed of alternating lava flows and pyroclastic layers, often rising thousands of meters."},
+      {text: "Shield cone", rank: 4, explanation: "Shield volcanoes have broad, gently sloping profiles built from fluid basaltic lava flows."},
+      {text: "Strato-volcano", rank: 3, explanation: "Stratovolcano is another term for a composite cone, which is much larger than a cinder cone."}
+    ]
+  },
+  {
+    question: "A rock is hard, crystalline, and dense. Its crystals are large and arranged in alternating light and dark colored layers. It contains no fossils. What type of rock is most likely being described?",
+    options: [
+      {text: "clastic sedimentary rock", rank: 4, explanation: "Clastic sedimentary rocks are composed of cemented sediment grains rather than interlocking metamorphic crystals and often contain fossils."},
+      {text: "extrusive igneous rock", rank: 3, explanation: "Extrusive igneous rocks cool rapidly at the surface, producing fine-grained or glassy textures rather than large banded crystals."},
+      {text: "foliated metamorphic rock", rank: 1, explanation: "High-grade foliated metamorphic rocks such as gneiss develop coarse, interlocking crystals segregated into alternating light and dark mineral bands under heat and directed pressure."},
+      {text: "nonfoliated metamorphic rock", rank: 2, explanation: "Nonfoliated metamorphic rocks (such as marble or quartzite) lack layered or banded mineral alignment."}
+    ]
+  },
+  {
+    question: "What is created by the collision between two oceanic plates?",
+    options: [
+      {text: "Convection currents", rank: 4, explanation: "Mantle convection currents drive plate motion rather than being created by plate collisions."},
+      {text: "Mountain belts", rank: 2, explanation: "Major non-volcanic continental mountain belts (such as the Himalayas) form primarily from continent-continent collision."},
+      {text: "Island arcs", rank: 1, explanation: "When two oceanic plates converge, one subducts beneath the other, triggering partial melting and volcanism that builds a curved chain of volcanic islands called an island arc."},
+      {text: "Rift valleys", rank: 3, explanation: "Rift valleys form at divergent boundaries where plates pull apart, not where they collide."}
+    ]
+  },
+  {
+    question: "Which of the following gives intrusive igneous rocks a coarse grained texture?",
+    options: [
+      {text: "Large crystals", rank: 1, explanation: "Intrusive (plutonic) magma cools slowly deep underground, giving mineral crystals ample time to grow large and form a coarse-grained (phaneritic) texture."},
+      {text: "Heavy elements", rank: 3, explanation: "Elemental density affects mineral composition rather than crystal grain size."},
+      {text: "Small crystals", rank: 2, explanation: "Small crystals produce a fine-grained (aphanitic) texture characteristic of rapidly cooled extrusive igneous rocks."},
+      {text: "Fragments of different shapes and sizes", rank: 4, explanation: "Angular or varied rock fragments characterize pyroclastic igneous rocks or clastic sedimentary breccias/conglomerates, not coarse-grained intrusive rocks."}
+    ]
+  },
+  {
+    question: "What is the depression that results when a volcanic cone collapses into an empty magma chamber?",
+    options: [
+      {text: "Caldera", rank: 1, explanation: "A caldera is a large basin-shaped depression formed when the summit of a volcano collapses inward after a major eruption empties the underlying magma chamber."},
+      {text: "Fissure", rank: 3, explanation: "A fissure is a linear crack or fracture in Earth's crust through which lava or gas erupts."},
+      {text: "Crater", rank: 2, explanation: "A volcanic crater is a smaller funnel-shaped opening around a vent formed mainly by explosive ejection rather than large-scale collapse into an emptied magma chamber."},
+      {text: "Vent", rank: 4, explanation: "A vent is the conduit or surface opening through which volcanic materials escape."}
+    ]
+  },
+
+    {
+    question: "What is the physical evidence that the core is composed mostly of iron?",
+    options: [
+      {text: "Volcanoes regularly erupt material from the core to the surface.", rank: 3, explanation: "Volcanoes tap magma chambers in the crust or upper mantle, not the deep core."},
+      {text: "Scientists have sampled the core and determined its composition.", rank: 4, explanation: "No drilling or sampling has ever reached Earth's core directly."},
+      {text: "The known mass of Earth requires material of high density at the core.", rank: 1, explanation: "Earth's overall density and moment of inertia—combined with seismic wave behavior and meteorites—indicate a very dense iron-rich core beneath the less dense mantle and crust."},
+      {text: "A and B", rank: 2, explanation: "Neither A nor B is true; magma does not come from the core and the core has not been directly sampled."}
+    ]
+  },
+  {
+    question: "What is the driving force for the movement of the lithospheric plates?",
+    options: [
+      {text: "Heat from the sun", rank: 3, explanation: "Solar heat drives atmospheric and oceanic circulation and weather, rather than deep tectonic plate motion."},
+      {text: "Heat in the atmosphere", rank: 4, explanation: "Atmospheric heat drives weather and climate systems, not lithospheric plate tectonics."},
+      {text: "Unequal distribution of heat within the Earth", rank: 1, explanation: "Internal heat from Earth's core and radioactive decay drives mantle convection, slab pull, and ridge push that move lithospheric plates."},
+      {text: "Unequal distribution of heat in the oceans", rank: 2, explanation: "Ocean thermal differences drive ocean currents rather than moving rigid tectonic plates."}
+    ]
+  },
+  {
+    question: "Which of the following is TRUE based on the Plate Tectonics Theory?",
+    options: [
+      {text: "The asthenosphere is strong and rigid.", rank: 4, explanation: "The lithosphere is the cool, rigid outer layer, whereas the underlying asthenosphere is weaker, hotter, and capable of flowing/deforming over geologic time."},
+      {text: "The lithosphere is divided into plates.", rank: 1, explanation: "A core tenet of plate tectonics is that Earth's rigid lithosphere is broken into major and minor tectonic plates that move relative to one another."},
+      {text: "The asthenosphere is divided into plates.", rank: 2, explanation: "The rigid lithosphere—not the weaker asthenosphere—is divided into tectonic plates."},
+      {text: "The asthenosphere moves over the lithosphere.", rank: 3, explanation: "Lithospheric plates move over the underlying asthenosphere, not the other way around."}
+    ]
+  },
+  {
+    question: "Through what process does the ocean floor constantly renew itself?",
+    options: [
+      {text: "Continental drift", rank: 2, explanation: "Continental drift describes the movement of continents across Earth's surface, whereas new oceanic crust forms at mid-ocean ridges."},
+      {text: "Sea-floor spreading", rank: 1, explanation: "At divergent mid-ocean ridges, rising magma cools to form new oceanic crust as older seafloor spreads outward, renewing the ocean floor."},
+      {text: "Subduction", rank: 3, explanation: "Subduction recycles or destroys older oceanic lithosphere back into the mantle rather than creating new ocean floor."},
+      {text: "Terranes", rank: 4, explanation: "Terranes are fault-bounded crustal fragments accreted onto continental margins, not the process that renews the ocean floor."}
+    ]
+  },
+  {
+    question: "Which of the following correctly describes diastrophism?",
+    options: [
+      {text: "It refers to the boundaries between crustal plates.", rank: 2, explanation: "Plate boundaries are zones of tectonic interaction, while diastrophism refers specifically to crustal deformation."},
+      {text: "It refers to a discredited theory of continent formation.", rank: 3, explanation: "Diastrophism is a valid geologic term for crustal deformation (folding, warping, and faulting), not a discredited theory."},
+      {text: "It refers to all processes in which magma moves from Earth’s surface to or near the surface.", rank: 4, explanation: "Movement and eruption of magma relate to volcanism/igneous activity rather than diastrophism."},
+      {text: "It refers to all the deformation of Earth’s crust by bending or breaking in response to great pressures exerted either from below or from within the crust.", rank: 1, explanation: "Diastrophism encompasses large-scale deformation of Earth's crust—such as folding and faulting—caused by tectonic stresses."}
+    ]
+  },
+  {
+    question: "Which are considered the most destructive earthquake waves?",
+    options: [
+      {text: "P waves", rank: 2, explanation: "Primary (P) waves are compressional body waves that travel fastest and arrive first, generally causing less structural damage than surface waves."},
+      {text: "Q waves", rank: 4, explanation: "Q waves are not a standard category of seismic earthquake waves."},
+      {text: "S Waves", rank: 3, explanation: "Secondary (S) waves are shear body waves that can cause strong shaking, but surface waves typically produce the largest ground motions and most severe damage."},
+      {text: "Surface waves", rank: 1, explanation: "Surface waves (such as Love and Rayleigh waves) travel along Earth's surface with larger amplitudes and slower attenuation, making them typically the most destructive seismic waves."}
+    ]
+  },
+  {
+    question: "What can happen to global temperatures for several years after a volcanic eruption.",
+    options: [
+      {text: "Temperatures may increase", rank: 2, explanation: "Large explosive volcanic eruptions inject stratospheric aerosols that reflect sunlight, usually causing net cooling rather than multi-year warming."},
+      {text: "Temperatures may decrease", rank: 1, explanation: "Major explosive eruptions release sulfur dioxide and fine aerosols into the stratosphere that reflect incoming solar radiation, often lowering global average temperatures for 1–3+ years."},
+      {text: "Temperatures can create more volcanoes", rank: 3, explanation: "Atmospheric temperature shifts do not generate new volcanoes."},
+      {text: "Temperatures are not affected by volcanic eruptions", rank: 4, explanation: "Large stratospheric eruptions are well documented to cause measurable short- to multi-year cooling."}
+    ]
+  },
+  {
+    question: "What type of rock forms from magma that cools and hardens?",
+    options: [
+      {text: "Clastic", rank: 4, explanation: "Clastic rocks are a type of sedimentary rock formed from weathered rock fragments compacted and cemented together."},
+      {text: "Igneous", rank: 1, explanation: "Igneous rocks form directly from the cooling and solidification (crystallization) of magma or lava."},
+      {text: "Metamorphic", rank: 3, explanation: "Metamorphic rocks form when existing rocks are altered by heat, pressure, or chemically active fluids without completely melting."},
+      {text: "Sedimentary", rank: 2, explanation: "Sedimentary rocks form from the accumulation, compaction, and cementation of sediments or chemical/biological precipitation."}
+    ]
+  },
+  {
+    question: "Which of the following statements about weathering is FALSE?",
+    options: [
+      {text: "Rock of different composition weather at different rates.", rank: 3, explanation: "This statement is true (differential weathering); minerals resistant to chemical or mechanical breakdown weather more slowly than less resistant minerals."},
+      {text: "Heat and heavy rainfall increase the rate of chemical weathering.", rank: 2, explanation: "This statement is true; warm temperatures and abundant moisture accelerate chemical reactions in rocks."},
+      {text: "The presence of soil slows down the weathering of the underlying bedrock.", rank: 1, explanation: "This statement is false; soil retains moisture and organic acids that typically enhance chemical weathering of underlying rock, even though it may cushion against some physical abrasion."},
+      {text: "The longer a rock is exposed at the surface, the more weathered becomes.", rank: 4, explanation: "This statement is true; longer exposure time generally allows greater cumulative physical and chemical weathering."}
+    ]
+  },
+  {
+    question: "Why do agricultural areas often experience the greatest amount of soil erosion? This is because _____.",
+    options: [
+      {text: "farms are typically located near streams", rank: 3, explanation: "While some farmland sits near waterways, tilling across fields is the widespread agricultural practice driving high soil erosion."},
+      {text: "farmers usually remove trees from their fields", rank: 2, explanation: "Clearing vegetation reduces root stabilization, though plowing/tilling is the classic agricultural mechanism highlighted here."},
+      {text: "they typically occur in areas of moderately steep slopes", rank: 4, explanation: "Many agricultural lands are on flat or gently rolling terrain, yet still experience high erosion due to soil disturbance."},
+      {text: "farming usually involves plowing the soil to plant seeds", rank: 1, explanation: "Plowing/tilling breaks up soil structure, buries protective plant residue, and leaves loose topsoil exposed to wind and water erosion."}
+    ]
+  }
+], 
 };
 
 function shuffleArray(array){
